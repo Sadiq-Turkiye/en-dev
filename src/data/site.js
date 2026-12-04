@@ -31,7 +31,7 @@ export const AUDIENCES = [
     kind: "Investors",
     title: "You want mature, de-risked industrial energy projects",
     text: "We bring opportunities to capital once they are technically and commercially developed: feasibility done, permitting strategy set, financing structure prepared.",
-    points: ["Infrastructure funds & private equity", "Strategic & industrial investors", "Banks, project-finance lenders & family offices"],
+    points: ["Banks, project-finance lenders & family offices", "Infrastructure funds & private equity", "Strategic & industrial investors"],
     cta: { label: "Explore opportunities", to: "/contact?as=investor" },
   },
 ];
