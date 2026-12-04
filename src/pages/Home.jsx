@@ -5,7 +5,7 @@ import PageHero from "../components/PageHero.jsx";
 import BlueprintDiagram from "../components/BlueprintDiagram.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import { ORDERED_COUNTRIES } from "../components/ProjectMap.jsx";
-import { DEFINITION, TRANSFORM, AUDIENCES, COUNTRY_REGIONS } from "../data/site.js";
+import { DEFINITION, TRANSFORM, AUDIENCES, COUNTRY_REGIONS, TARGET_ASSETS } from "../data/site.js";
 import { SERVICES } from "../data/services.js";
 
 export default function Home() {
@@ -52,7 +52,7 @@ export default function Home() {
 
       <section className="page-section page-section-white" aria-labelledby="home-audiences">
         <div className="container reveal">
-          <SectionHeading number="03" eyebrow="Who we bring together" id="home-audiences" title="Your asset, your capital, our shared opportunity" />
+          <SectionHeading number="03" eyebrow="Who we bring together" id="home-audiences" title="Your Asset, Your Capital, Our Shared Opportunity" />
           <div className="aud-grid stagger">
             {AUDIENCES.map((audience, i) => (
               <article key={audience.key} className={`aud-card aud-${audience.key}`} style={{ "--i": i }}>
@@ -65,6 +65,24 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <section className="page-section" aria-labelledby="home-assets">
+        <div className="container reveal">
+          <SectionHeading number="04" eyebrow="What we develop" id="home-assets" title="Four types of industrial assets" />
+          <ul className="asset-grid stagger">
+            {TARGET_ASSETS.map((a, i) => (
+              <li key={a.tag} className="asset-card" style={{ "--i": i }}>
+                <span className="asset-tag" aria-hidden="true"><Icon name={a.icon} /></span>
+                <Icon name={a.icon} className="asset-watermark" />
+                <h3>{a.title}</h3>
+                <p>{a.text}</p>
+                {a.chips.length > 0 && <ul className="chips">{a.chips.map((c) => <li key={c}>{c}</li>)}</ul>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="region-band" aria-labelledby="home-regions">
         <div className="region-band-top">
           <div className="container region-band-head reveal">

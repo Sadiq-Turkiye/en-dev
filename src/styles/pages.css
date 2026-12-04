@@ -59,9 +59,9 @@
 .value-grid .section-head { margin-bottom: 22px; }
 .value-grid .section-copy + .loc-link { margin-top: 24px; }
 .value-panel { border: 1px solid var(--line); border-radius: 20px; background: var(--bg); padding: 28px; }
-.value-panel ul { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.value-panel ul { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .value-panel li { border: 1px solid var(--line); background: #fff; padding: 7px 13px; border-radius: 999px; font-size: 14px; }
-.value-before, .value-after { padding: 22px; border-radius: var(--radius); }
+.value-before, .value-after { padding: 22px; border-radius: var(--radius); text-align: center; }
 .value-before { background: #fff; border: 1px dashed #C9D7E8; }
 .value-after { background: var(--light-blue); border: 1px solid #ADC8E9; }
 .value-after li { display: inline-flex; align-items: center; gap: 6px; color: var(--deep-blue); font-weight: 500; }

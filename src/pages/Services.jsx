@@ -8,7 +8,7 @@ import EnquiryBox from "../components/EnquiryBox.jsx";
 import DevelopmentProcess from "../components/DevelopmentProcess.jsx";
 import { SERVICES } from "../data/services.js";
 import LineArt from "../components/LineArt.jsx";
-import { STRUCTURES, TARGET_ASSETS, MODELS } from "../data/site.js";
+import { STRUCTURES } from "../data/site.js";
 
 const PARTNERSHIP = [
   { art: "casefile", title: "A clear development case", text: "for your site, plant or industrial energy asset" },
@@ -54,26 +54,9 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="page-section page-section-white" aria-labelledby="assetTitle">
+      <section className="page-section page-section-white" aria-labelledby="partnerTitle">
         <div className="container reveal">
-          <SectionHeading number="03" eyebrow="What we develop" id="assetTitle" title="Four types of industrial assets" />
-          <ul className="asset-grid stagger">
-            {TARGET_ASSETS.map((a, i) => (
-              <li key={a.tag} className="asset-card" style={{ "--i": i }}>
-                <span className="asset-tag" aria-hidden="true"><Icon name={a.icon} /></span>
-                <Icon name={a.icon} className="asset-watermark" />
-                <h3>{a.title}</h3>
-                <p>{a.text}</p>
-                {a.chips.length > 0 && <ul className="chips">{a.chips.map((c) => <li key={c}>{c}</li>)}</ul>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="page-section" aria-labelledby="partnerTitle">
-        <div className="container reveal">
-          <SectionHeading number="04" eyebrow="Working with EN-DEV" id="partnerTitle" title="A partnership built around your asset" />
+          <SectionHeading number="03" eyebrow="Working with EN-DEV" id="partnerTitle" title="A partnership built around your asset" />
           <ul className="feature-cards stagger">
             {PARTNERSHIP.map((f, i) => (
               <li key={f.title} className="feature-card" style={{ "--i": i }}>
@@ -86,9 +69,9 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="page-section page-section-white" aria-labelledby="strTitle">
+      <section className="page-section" aria-labelledby="strTitle">
         <div className="container reveal">
-          <SectionHeading number="05" eyebrow="Typical project structures" id="strTitle" title="Several value levers, one investable project" />
+          <SectionHeading number="04" eyebrow="Typical project structures" id="strTitle" title="Several value levers, one investable project" />
           <ul className="formula-list stagger">
             {STRUCTURES.map((parts, row) => (
               <li key={row} style={{ "--i": row }}>
@@ -108,13 +91,6 @@ export default function Services() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className="page-section" aria-labelledby="models-title">
-        <div className="container reveal">
-          <SectionHeading number="06" eyebrow="How we participate" id="models-title" title="Different models, aligned interests" />
-          <ul className="participation-grid stagger">{MODELS.map((model, i) => <li key={model.title} style={{ "--i": i }}><span className="participation-number">0{i + 1}</span><h3>{model.title}</h3><p>{model.text}</p></li>)}</ul>
         </div>
       </section>
 
