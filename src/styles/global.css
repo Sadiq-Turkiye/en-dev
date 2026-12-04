@@ -537,8 +537,8 @@ a.channel-value:hover { color: var(--logo-blue); }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 32px; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
 @media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
-.footer-logo { display: inline-block; background: #fff; padding: 9px 14px; border-radius: 10px; margin-bottom: 14px; box-shadow: 0 10px 24px -12px rgba(0,0,0,.5); }
-.footer-logo img { height: 24px; width: auto; }
+.footer-logo { display: inline-block; margin-bottom: 14px; }
+.footer-logo img { height: 24px; width: auto; filter: brightness(0) invert(1); }
 .footer-brand p { color: #A9BCD3; max-width: 280px; }
 .site-footer h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .16em; color: #fff; margin-bottom: 12px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; color: #A9BCD3; }
