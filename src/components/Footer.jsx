@@ -23,10 +23,10 @@ export default function Footer() {
         <div>
           <h4>Get in touch</h4>
           <ul>
-            <li><a href={CONTACT.phoneHref}>{CONTACT.phone}</a></li>
-            <li><a href={CONTACT.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-            <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
             <li><a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href={CONTACT.whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href={CONTACT.phoneHref}>{CONTACT.phone}</a></li>
+            <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
           </ul>
         </div>
       </div>
