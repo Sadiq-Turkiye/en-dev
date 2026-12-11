@@ -24,7 +24,7 @@ function Head({ num, eyebrow, title, id }) {
 
 export default function Portfolio() {
   useEffect(() => {
-    document.title = "Our Portfolio | EN-DEV";
+    document.title = "EN-DEV";
   }, []);
 
   return (

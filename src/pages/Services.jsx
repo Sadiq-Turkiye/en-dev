@@ -17,7 +17,7 @@ const PARTNERSHIP = [
 ];
 
 export default function Services() {
-  useEffect(() => { document.title = "Our Services | EN-DEV"; }, []);
+  useEffect(() => { document.title = "EN-DEV"; }, []);
   return (
     <div className="themed-page services-page">
       <PageHero

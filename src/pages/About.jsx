@@ -7,7 +7,7 @@ import SectionHeading from "../components/SectionHeading.jsx";
 import { DEFINITION, PILLARS } from "../data/site.js";
 
 export default function About() {
-  useEffect(() => { document.title = "About Us | EN-DEV"; }, []);
+  useEffect(() => { document.title = "EN-DEV"; }, []);
   return (
     <div className="themed-page about-page">
       <PageHero

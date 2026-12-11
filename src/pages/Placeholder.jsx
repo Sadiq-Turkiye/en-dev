@@ -5,7 +5,7 @@ import Icon from "../components/Icon.jsx";
 // Temporary page shell until each page is designed.
 export default function Placeholder({ num, title, text }) {
   useEffect(() => {
-    document.title = `${title} | EN-DEV`;
+    document.title = "EN-DEV";
   }, [title]);
 
   return (

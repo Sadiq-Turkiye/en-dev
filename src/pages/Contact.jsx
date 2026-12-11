@@ -17,7 +17,7 @@ export default function Contact() {
   const toastTimer = useRef();
 
   useEffect(() => {
-    document.title = "Contact Us | EN-DEV";
+    document.title = "EN-DEV";
   }, []);
 
   // "Invest with us" in the navbar presets the investor persona

@@ -37,7 +37,7 @@ function PartnerCard({ partner, index }) {
 
 export default function Partners() {
   useEffect(() => {
-    document.title = "Partners | EN-DEV";
+    document.title = "EN-DEV";
   }, []);
 
   return (

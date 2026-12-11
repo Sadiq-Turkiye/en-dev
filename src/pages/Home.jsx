@@ -9,7 +9,7 @@ import { DEFINITION, TRANSFORM, AUDIENCES, COUNTRY_REGIONS, TARGET_ASSETS } from
 import { SERVICES } from "../data/services.js";
 
 export default function Home() {
-  useEffect(() => { document.title = "EN-DEV | Industrial Energy Transition & Asset Development"; }, []);
+  useEffect(() => { document.title = "EN-DEV"; }, []);
   return (
     <div className="themed-page home-page">
       <PageHero
