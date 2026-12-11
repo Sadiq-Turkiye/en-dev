@@ -13,8 +13,6 @@
 .page-cta { padding-top: 80px; }
 .enquiry-zone { padding: 72px 0 96px; }
 .page-section:not(.page-section-white) + .enquiry-zone { padding-top: 0; }
-/* About: empty slot kept for upcoming content */
-.about-reserved .container { min-height: 280px; }
 .enquiry-zone .pmap-cta { margin-top: 0; }
 @media (max-width: 960px) { .enquiry-zone { padding: 52px 0 64px; } }
 .themed-page .section-head { max-width: 760px; margin-bottom: 36px; }

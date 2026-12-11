@@ -37,12 +37,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* 03: reserved for new content (replaces "Where we connect"). Left intentionally empty. */}
-      <section className="page-section page-section-white about-reserved" aria-hidden="true">
-        <div className="container" />
-      </section>
-
-
     </div>
   );
 }
