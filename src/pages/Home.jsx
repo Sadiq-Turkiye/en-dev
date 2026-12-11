@@ -4,8 +4,9 @@ import Icon from "../components/Icon.jsx";
 import PageHero from "../components/PageHero.jsx";
 import BlueprintDiagram from "../components/BlueprintDiagram.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
+import AssetTypes from "../components/AssetTypes.jsx";
 import { ORDERED_COUNTRIES } from "../components/ProjectMap.jsx";
-import { DEFINITION, TRANSFORM, AUDIENCES, COUNTRY_REGIONS, TARGET_ASSETS } from "../data/site.js";
+import { DEFINITION, TRANSFORM, AUDIENCES, COUNTRY_REGIONS } from "../data/site.js";
 import { SERVICES } from "../data/services.js";
 
 export default function Home() {
@@ -66,22 +67,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="page-section" aria-labelledby="home-assets">
-        <div className="container reveal">
-          <SectionHeading number="04" eyebrow="What we develop" id="home-assets" title="Four types of industrial assets" />
-          <ul className="asset-grid stagger">
-            {TARGET_ASSETS.map((a, i) => (
-              <li key={a.tag} className="asset-card" style={{ "--i": i }}>
-                <span className="asset-tag" aria-hidden="true"><Icon name={a.icon} /></span>
-                <Icon name={a.icon} className="asset-watermark" />
-                <h3>{a.title}</h3>
-                <p>{a.text}</p>
-                {a.chips.length > 0 && <ul className="chips">{a.chips.map((c) => <li key={c}>{c}</li>)}</ul>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      <AssetTypes number="04" id="home-assets" />
 
       <section className="region-band" aria-labelledby="home-regions">
         <div className="region-band-top">

@@ -4,6 +4,7 @@ import Icon from "../components/Icon.jsx";
 import PageHero from "../components/PageHero.jsx";
 import BlueprintDiagram from "../components/BlueprintDiagram.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
+import AssetTypes from "../components/AssetTypes.jsx";
 import { DEFINITION, PILLARS } from "../data/site.js";
 
 export default function About() {
@@ -37,6 +38,7 @@ export default function About() {
         </div>
       </section>
 
+      <AssetTypes number="03" id="about-assets" className="page-section page-section-white" />
     </div>
   );
 }

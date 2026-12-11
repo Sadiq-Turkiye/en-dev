@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
 import CountUp from "../components/CountUp.jsx";
 import ProjectMap from "../components/ProjectMap.jsx";
-import EnquiryBox from "../components/EnquiryBox.jsx";
 import PortfolioScene from "../components/portfolio/PortfolioScene.jsx";
 import { FOCUS, CONNECT } from "../data/site.js";
 
@@ -88,7 +87,6 @@ export default function Portfolio() {
         <div className="container reveal">
           <Head num="02" eyebrow="Where we work" id="mapTitle" />
           <ProjectMap />
-          <EnquiryBox title="Want to know more about our projects?" text="Ask us about our work in any of these countries." label="Know about our projects" to="/contact#enquiry" />
         </div>
       </section>
 
