@@ -10,7 +10,7 @@ export default function Footer() {
           <Link to="/" className="footer-logo" aria-label="EN-DEV home">
             <img src={logo} alt="EN-DEV" />
           </Link>
-          <p>Industrial development and investment, engineered with purpose.</p>
+          <p>Industrial development and investment, engineered with purpose. Sustainable growth enabled by connecting engineering expertise, capital, and strategic partnerships.</p>
         </div>
         <div>
           <h4>Company</h4>
