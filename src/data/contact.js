@@ -1,10 +1,10 @@
 // Contact details and form options — single source of truth for the site.
 
 export const CONTACT = {
-  phone: "+90 541 340 36 89",
-  phoneHref: "tel:+905413403689",
+  phone: "+90 537 349 36 95",
+  phoneHref: "tel:+905373493695",
   email: "M.abuali@en-dev.co",
-  whatsappHref: "https://wa.me/905413403689",
+  whatsappHref: "https://wa.me/905373493695",
   linkedin: "https://www.linkedin.com/company/en-dev-platform",
   city: "Istanbul, Türkiye",
   coords: "41.0082° N · 28.9784° E",
