@@ -1,12 +1,11 @@
 // Contact details and form options — single source of truth for the site.
 
 export const CONTACT = {
-  phone: "+90 212 497 09 82",
-  phoneHref: "tel:+902124970982",
-  email: "info@naukaplan.com",
-  // WhatsApp: placeholder uses the office number — replace with the real WhatsApp number (digits only, with country code)
-  whatsappHref: "https://wa.me/902124970982",
-  linkedin:"https://www.linkedin.com/company/naukaplan/",
+  phone: "+90 537 349 36 95",
+  phoneHref: "tel:+905373493695",
+  email: "M.abuali@en-dev.co",
+  whatsappHref: "https://wa.me/905373493695",
+  linkedin: "https://www.linkedin.com/company/en-dev-platform",
   city: "Istanbul, Türkiye",
   coords: "41.0082° N · 28.9784° E",
   // Google Maps embed (no API key required). Replace the query with the exact office address when available.
