@@ -224,7 +224,6 @@
 }
 .region-card:hover, .region-card:focus-visible { border-color: #ADC8E9; box-shadow: var(--shadow-lg); transform: translateY(-3px); }
 .region-card-name { color: var(--logo-blue); font-size: 18px; font-weight: 700; }
-.region-card-region { color: var(--muted); font-size: 13px; }
 .region-card-arrow {
   position: absolute; right: 18px; bottom: 18px; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%;
   background: var(--light-blue); color: var(--logo-blue); transition: background .25s, color .25s;
@@ -257,3 +256,13 @@
 @media (prefers-reduced-motion: reduce) {
   .feature-card, .region-card, .region-card-arrow svg { transition: none; }
 }
+
+/* About: offices */
+.office-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+.office-card { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; background: #fff; border-radius: 18px; box-shadow: var(--shadow); }
+.office-card .aud-icon { margin-bottom: 16px; }
+.office-label { padding: 4px 0; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--logo-blue); }
+.office-card h3 { margin: 6px 0 8px; color: var(--deep-blue); font-size: 20px; }
+.office-card address { display: flex; flex-direction: column; font-style: normal; color: var(--muted); line-height: 1.6; }
+.office-card.is-soon { background: transparent; box-shadow: none; border: 1px dashed #ADC8E9; }
+.office-card.is-soon .office-label { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--light-blue); }

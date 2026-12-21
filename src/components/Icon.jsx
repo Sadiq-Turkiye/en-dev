@@ -17,6 +17,7 @@ const PATHS = {
   copy:<><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></>,
   factory: <><path d="M3 21V10l5 3V10l5 3V10l5 3V4h3v17z" /><path d="M7 17h2M12 17h2" /></>,
   bolt: <path d="M13 3 5 14h6l-1 7 8-11h-6z" />,
+  blueprint: <><path d="M3 6.5 6.5 3 21 17.5 17.5 21z" /><path d="m9 5.5-1.5 1.5M12 8.5 10.5 10M15 11.5 13.5 13M18 14.5 16.5 16" /><path d="m4 20 1-4L16.2 4.8a2 2 0 0 1 2.9 2.9L8 19z" /></>,
   cog: <><circle cx="12" cy="12" r="3" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></>,
   coins: <><ellipse cx="9" cy="7" rx="6" ry="3" /><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7" /><path d="M9 15v2c0 1.7 2.7 3 6 3s6-1.3 6-3v-5c0-1.7-2.7-3-6-3" /></>,
   compass: <><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></>,

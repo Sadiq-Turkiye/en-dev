@@ -179,21 +179,3 @@ export const STRUCTURES = [
   [L.restr, L.infra],
   [L.site, L.gen, L.store, L.tenant],
 ];
-
-// Countries shown on the portfolio map (geometry lives in mapGeometry.js)
-export const COUNTRY_REGIONS = {
-  "United Kingdom": "Western Europe",
-  Spain: "Southern Europe",
-  Italy: "Southern Europe",
-  Poland: "Central Europe",
-  Hungary: "Central Europe",
-  Serbia: "Southeast Europe",
-  "Türkiye": "Europe & Asia",
-  Jordan: "Middle East",
-  Yemen: "Arabian Peninsula",
-  Azerbaijan: "South Caucasus",
-  Turkmenistan: "Central Asia",
-  Uzbekistan: "Central Asia",
-  Kazakhstan: "Central Asia",
-  Kyrgyzstan: "Central Asia",
-};

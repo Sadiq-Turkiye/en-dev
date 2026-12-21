@@ -6,12 +6,27 @@ export const CONTACT = {
   email: "M.abuali@en-dev.co",
   whatsappHref: "https://wa.me/905373493695",
   linkedin: "https://www.linkedin.com/company/en-dev-platform",
-  city: "Istanbul, Türkiye",
-  coords: "41.0082° N · 28.9784° E",
-  // Google Maps embed (no API key required). Replace the query with the exact office address when available.
-  mapEmbed: "https://maps.google.com/maps?q=41.0082,28.9784&z=12&output=embed",
-  mapLink: "https://www.google.com/maps/search/?api=1&query=41.0082,28.9784",
+  city: "Arnavutköy, İstanbul, Türkiye",
+  coords: "41°11'07.1\" N · 28°44'26.5\" E",
+  // Google Maps embed (no API key required).
+  mapEmbed: "https://maps.google.com/maps?q=41.185306,28.740694&z=16&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=41.185306,28.740694",
 };
+
+// Offices shown on the About page.
+export const OFFICES = [
+  {
+    title: "Istanbul office",
+    lines: ["Arnavutköy, İstanbul", "Türkiye"],
+    mapLink: "https://www.google.com/maps/search/?api=1&query=41.185306,28.740694",
+  },
+  {
+    label: "Coming soon",
+    title: "Zurich office",
+    lines: ["Zurich", "Switzerland"],
+    soon: true,
+  },
+];
 
 export const PERSONAS = [
   { value: "investor", label: "Investor", hint: "Explore opportunities", reason: "Investment opportunity" },

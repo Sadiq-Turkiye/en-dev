@@ -6,6 +6,7 @@ import BlueprintDiagram from "../components/BlueprintDiagram.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import AssetTypes from "../components/AssetTypes.jsx";
 import { DEFINITION, PILLARS } from "../data/site.js";
+import { OFFICES } from "../data/contact.js";
 
 export default function About() {
   useEffect(() => { document.title = "EN-DEV"; }, []);
@@ -39,6 +40,23 @@ export default function About() {
       </section>
 
       <AssetTypes number="03" id="about-assets" className="page-section page-section-white" />
+
+      <section className="page-section" aria-labelledby="about-offices">
+        <div className="container reveal">
+          <SectionHeading number="04" eyebrow="Where to find us" id="about-offices" title="Our offices" />
+          <ul className="office-grid">
+            {OFFICES.map((office) => (
+              <li className={`office-card${office.soon ? " is-soon" : ""}`} key={office.lines.join()}>
+                <div className="aud-icon"><Icon name="pin" /></div>
+                {office.label && <span className="office-label">{office.label}</span>}
+                {office.title && <h3>{office.title}</h3>}
+                <address>{office.lines.map((line) => <span key={line}>{line}</span>)}</address>
+                {office.mapLink && <a className="loc-link" href={office.mapLink} target="_blank" rel="noopener noreferrer">Open in Google Maps <Icon name="external" /></a>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
     </div>
   );
 }

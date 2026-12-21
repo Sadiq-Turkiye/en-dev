@@ -6,7 +6,7 @@ import BlueprintDiagram from "../components/BlueprintDiagram.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 import AssetTypes from "../components/AssetTypes.jsx";
 import { ORDERED_COUNTRIES } from "../components/ProjectMap.jsx";
-import { DEFINITION, TRANSFORM, AUDIENCES, COUNTRY_REGIONS } from "../data/site.js";
+import { DEFINITION, TRANSFORM, AUDIENCES } from "../data/site.js";
 import { SERVICES } from "../data/services.js";
 
 export default function Home() {
@@ -84,7 +84,6 @@ export default function Home() {
               <li key={c.id} style={{ "--i": i }}>
                 <Link to="/contact#enquiry" className="region-card">
                   <span className="region-card-name">{c.name}</span>
-                  <span className="region-card-region">{COUNTRY_REGIONS[c.name]}</span>
                   <span className="region-card-arrow" aria-hidden="true"><Icon name="arrow" /></span>
                 </Link>
               </li>

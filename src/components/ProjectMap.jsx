@@ -1,10 +1,12 @@
 import { useState } from "react";
 import Icon from "./Icon.jsx";
 import { MAP_VIEWBOX, MAP_LAND, MAP_COUNTRIES } from "../data/mapGeometry.js";
-import { COUNTRY_REGIONS } from "../data/site.js";
 
-// Keep the Balkans label clear of its neighbours.
-const LABEL_POSITIONS = { Serbia: { x: 366, y: 270, anchor: "end" } };
+// Keep the Balkan labels clear of their neighbours.
+const LABEL_POSITIONS = {
+  Serbia: { x: 414, y: 268, anchor: "start" },
+  "Bosnia and Herzegovina": { x: 366, y: 318, anchor: "middle" },
+};
 
 // Türkiye (home market) leads the list; the rest keep their west-to-east order.
 export const ORDERED_COUNTRIES = [
@@ -57,7 +59,6 @@ export default function ProjectMap() {
               >
                 <span className="pmap-idx">{String(i + 1).padStart(2, "0")}</span>
                 <span className="pmap-name">{c.name}</span>
-                <span className="pmap-region">{COUNTRY_REGIONS[c.name]}</span>
                 <Icon name="arrow" className="pmap-item-arrow" />
               </button>
             </li>
@@ -84,7 +85,7 @@ export default function ProjectMap() {
             const label = LABEL_POSITIONS[c.name];
             return (
               <g key={`m${c.id}`} className={`pmap-marker${active === c.name ? " on" : ""}`}>
-                {label && <path d={`M${c.x} ${c.y} L${label.x + 6} ${label.y - 5}`} className="pmap-label-line" />}
+                {label && <path d={label.anchor === "middle" ? `M${c.x} ${c.y} L${label.x} ${label.y - 17}` : `M${c.x} ${c.y} L${label.anchor === "start" ? label.x - 3 : label.x + 3} ${label.y - 5}`} className="pmap-label-line" />}
                 <text x={label?.x ?? c.x} y={label?.y ?? c.y + 5} textAnchor={label?.anchor ?? "middle"} className="pmap-label">{c.name}</text>
               </g>
             );
@@ -95,7 +96,7 @@ export default function ProjectMap() {
             <span className="pmap-detail-icon"><Icon name={activeCountry ? "pin" : "compass"} /></span>
             <div>
               <strong>{activeCountry?.name ?? "An international presence"}</strong>
-              <span>{activeCountry ? COUNTRY_REGIONS[activeCountry.name] : "Select a country to explore the map"}</span>
+              <span>{activeCountry ? "Country of activity" : "Select a country to explore the map"}</span>
             </div>
           </div>
           <button type="button" className="pmap-reset" onClick={clearSelection} disabled={!selected}>Clear selection</button>
@@ -104,7 +105,7 @@ export default function ProjectMap() {
           </div>
         </figcaption>
       </figure>
-      <span className="pmap-status" role="status">{selected ? `${selected} selected. ${COUNTRY_REGIONS[selected]}.` : "All countries shown."}</span>
+      <span className="pmap-status" role="status">{selected ? `${selected} selected.` : "All countries shown."}</span>
     </div>
   );
 }

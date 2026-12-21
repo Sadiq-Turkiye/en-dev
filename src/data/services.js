@@ -10,7 +10,7 @@ export const SERVICES = [
     items: ["Renewable energy integration", "Battery energy storage (BESS)", "Electrification & energy modelling"],
   },
   {
-    id: "technical", icon: "cog", title: "Technical development",
+    id: "technical", icon: "blueprint", title: "Technical development",
     text: "Turn a promising idea into a defined project, with the studies, engineering and delivery strategy needed to move it forward.",
     items: ["Feasibility & technical studies", "Grid & permitting strategy", "Supplier selection & EPC strategy"],
   },
